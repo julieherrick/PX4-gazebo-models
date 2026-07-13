@@ -321,8 +321,8 @@
       <d_gain>0.02</d_gain>
       <i_max>0</i_max>
       <i_min>0</i_min>
-      <cmd_max>0.3</cmd_max>
-      <cmd_min>-0.3</cmd_min>
+      <cmd_max>3.14159</cmd_max>
+      <cmd_min>-3.14159</cmd_min>
     </plugin>
 
     <plugin
@@ -335,8 +335,8 @@
       <d_gain>0.015</d_gain>
       <i_max>0</i_max>
       <i_min>0</i_min>
-      <cmd_max>0.3</cmd_max>
-      <cmd_min>-0.3</cmd_min>
+      <cmd_max>2.35619</cmd_max>
+      <cmd_min>-2.35619</cmd_min>
     </plugin>
 
     <plugin
@@ -349,8 +349,8 @@
       <d_gain>0.015</d_gain>
       <i_max>0</i_max>
       <i_min>0</i_min>
-      <cmd_max>0.3</cmd_max>
-      <cmd_min>-0.3</cmd_min>
+      <cmd_max>6.28318</cmd_max>
+      <cmd_min>-6.28318</cmd_min>
     </plugin>
 
   </model>
